@@ -5,13 +5,13 @@ namespace: external-secrets
 helmChartInflationGenerator:
 - chartName: external-secrets
   chartRepoUrl: https://charts.external-secrets.io
-  #chartVersion: v0.5.2   # will use "latest" when not specified
+  #chartVersion: v3.0.0   # will use "latest" when not specified
   releaseNamespace: external-secrets
   releaseName: external-secrets
   values: values.yaml
   extraArgs:
-  - --skip-crds
+  #- --skip-crds
 
 resources:
 - external-secrets.namespace.yaml 
-- https://raw.githubusercontent.com/external-secrets/external-secrets/main/deploy/crds/bundle.yaml
+#- https://raw.githubusercontent.com/external-secrets/external-secrets/main/deploy/crds/bundle.yaml

@@ -7,7 +7,7 @@ image:
   tag: ""
 
 # -- If set, install and upgrade CRDs through helm chart.
-installCRDs: false
+installCRDs: true
 
 crds:
   # -- If true, create CRDs for Cluster External Secret.
